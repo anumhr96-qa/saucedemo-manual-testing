@@ -1,8 +1,8 @@
-# Test Plan: Sauce Demo (practice project)
+# Test Plan: Sauce Demo (Demo Project)
 
 | Item | Details |
 |---|---|
-| Application | https://www.saucedemo.com (public practice shop) |
+| Application | https://www.saucedemo.com (public demo shop) |
 | Objective | Check that a shopper can log in, manage the cart and place an order |
 | In scope | Login, product list and sorting, cart, checkout, logout |
 | Out of scope | Payments, performance, security, API testing |
