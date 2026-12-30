@@ -1,6 +1,6 @@
-# Sauce Demo Manual Testing (practice project)
+# Sauce Demo Manual Testing (Demo Project)
 
-Manual testing of https://www.saucedemo.com, a public practice shop. The scope is login, product sorting, cart, checkout and logout.
+Manual testing of https://www.saucedemo.com, a public demo shop. The scope is login, product sorting, cart, checkout and logout.
 
 | Document | What is in it |
 |---|---|
